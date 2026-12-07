@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ferdiansyah Dwi Agustian — Portfolio</title>
+  <meta name="description" content="Portofolio Ferdiansyah Dwi Agustian (Ferdy), mahasiswa Teknik Sistem Energi Institut Teknologi PLN yang tertarik pada ketenagalistrikan, pembangkit listrik, dan energi terbarukan.">
+  <meta name="theme-color" content="#1E3322">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ferdiansyah Dwi Agustian — Portfolio">
+  <meta property="og:description" content="Mahasiswa Teknik Sistem Energi · Ketenagalistrikan · Energi Terbarukan">
+  <meta property="og:image" content="/assets/img/og.jpg">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Ikon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sparkle" viewBox="0 0 64 64"><path d="M32 2c2.200 16 6.500 26.800 30 30-23.500 3.200-27.800 14-30 30-2.200-16-6.500-26.800-30-30C25.500 28.800 29.800 18 32 2Z" fill="currentColor"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.500M5.500 10v9.500h13V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.600" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.500 20c.8-3.800 3.800-6 7.500-6s6.700 2.200 7.500 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3.500" y="7.500" width="17" height="12" rx="2.500" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7.500V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.500M3.500 13h17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6.500" y="6.500" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.500 3.500v3M14.500 3.500v3M9.500 17.500v3M14.500 17.500v3M3.500 9.500h3M3.500 14.500h3M17.500 9.500h3M17.500 14.500h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.500" y="5.500" width="17" height="13" rx="2.500" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4.500 7.500 7.500 6 7.500-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.500 3.500h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15.500 15.500 0 0 1 4.500 5.500a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.500V16M8 7.600v.1M11.500 16v-5.500M11.500 13c0-1.500 1-2.500 2.400-2.500s2.100 1 2.100 2.500V16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.100" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5.500L19.500 12 14 17.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.500-5.800 6.500-11A6.500 6.500 0 0 0 5.500 10c0 5.200 6.500 11 6.500 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.300" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Lewati ke konten</a>
+
+<!-- NAVBAR: floating pill (desktop) + tab bar (mobile) -->
+<nav class="nav" id="nav" aria-label="Navigasi utama">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#home" aria-label="Ferdy, ke atas">
+      <svg class="spark" aria-hidden="true"><use href="#sparkle"/></svg>
+      <span>Ferdy</span>
+    </a>
+    <span class="nav__indicator" aria-hidden="true"></span>
+    <a class="nav__link is-active" href="#home" data-target="home"><svg aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+    <a class="nav__link" href="#about" data-target="about"><svg aria-hidden="true"><use href="#i-user"/></svg><span>About</span></a>
+    <a class="nav__link" href="#experience" data-target="experience"><svg aria-hidden="true"><use href="#i-briefcase"/></svg><span>Experience</span></a>
+    <a class="nav__link" href="#projects" data-target="projects"><svg aria-hidden="true"><use href="#i-chip"/></svg><span>Projects</span></a>
+    <a class="nav__link nav__link--cta" href="#contact" data-target="contact"><svg aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home" data-section>
+    <div class="hero__bg" id="vanta" aria-hidden="true"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+
+    <div class="wrap hero__grid">
+      <div class="hero__photo reveal">
+        <div class="hero__block" aria-hidden="true"></div>
+        <svg class="spark spark--a" aria-hidden="true"><use href="#sparkle"/></svg>
+        <svg class="spark spark--b" aria-hidden="true"><use href="#sparkle"/></svg>
+        <img src="/assets/img/ferdy.webp" srcset="/assets/img/ferdy-sm.webp 448w, /assets/img/ferdy.webp 896w" sizes="(max-width: 760px) 70vw, 380px" width="896" height="1193" alt="Foto Ferdiansyah Dwi Agustian berjas hitam" fetchpriority="high">
+      </div>
+
+      <div class="hero__text">
+        <p class="hero__big" aria-hidden="true">
+          <span>PORTFOLIO</span><span>PORTFOLIO</span><span>PORTFOLIO</span>
+        </p>
+        <h1 class="hero__name reveal">Ferdiansyah<br>Dwi Agustian</h1>
+        <p class="hero__role reveal">Teknik Sistem Energi</p>
+        <ul class="hero__meta reveal">
+          <li><a class="link" href="mailto:ferdiansyahagustian7@gmail.com">ferdiansyahagustian7@gmail.com</a></li>
+          <li>LinkedIn: Ferdiansyah Agustian &nbsp;·&nbsp; IG: <a class="link" href="https://instagram.com/efrdy_" target="_blank" rel="noopener">efrdy_</a></li>
+        </ul>
+        <div class="hero__cta reveal">
+          <a class="btn btn--amber" href="#about"><span>Kenalan dulu</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#contact"><span>Get in touch!</span></a>
+        </div>
+      </div>
+
+      <a class="scroll-btn" href="#about" aria-label="Scroll ke bawah">
+        <span>Scroll<br>down</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" data-section>
+    <div class="wrap about__grid">
+      <div class="about__text">
+        <h2 class="hello" id="hello">Hello,<br>I’m <span class="mark" id="mark-ferdy">Ferdy</span>!</h2>
+        <p class="about__bio reveal">Mahasiswa Teknik Sistem Energi yang memiliki ketertarikan pada bidang ketenagalistrikan, pembangkit listrik, dan energi terbarukan. Memiliki pribadi yang disiplin, teliti, dan bertanggung jawab, serta mampu bekerja secara mandiri maupun dalam tim. Memiliki semangat belajar yang tinggi dan berkomitmen untuk terus mengembangkan kemampuan serta pengetahuan di bidang energi.</p>
+        <div class="about__links reveal">
+          <a class="btn btn--orange" href="https://www.linkedin.com/search/results/all/?keywords=Ferdiansyah%20Agustian" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span>linkedin.com/ferdiansyah agustian</span></a>
+        </div>
+      </div>
+
+      <aside class="about__card reveal" aria-label="Kontak singkat">
+        <div class="about__frame">
+          <div class="about__arch" aria-hidden="true"></div>
+          <img src="/assets/img/ferdy.webp" width="896" height="1193" alt="" loading="lazy">
+          <span class="pill pill--amber pill--l">Tangerang</span>
+          <span class="pill pill--orange pill--r">Indonesia</span>
+        </div>
+        <div class="about__contact">
+          <h3>Contact</h3>
+          <p><svg aria-hidden="true"><use href="#i-pin"/></svg>Tangerang</p>
+          <p><svg aria-hidden="true"><use href="#i-mail"/></svg><a class="link" href="mailto:ferdiansyahagustian7@gmail.com">ferdiansyahagustian7@gmail.com</a></p>
+          <p><svg aria-hidden="true"><use href="#i-phone"/></svg><a class="link" href="tel:+6281287412159">081287412159</a></p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- RESUME: Education + Skills -->
+    <div class="resume" id="resume">
+      <div class="wrap resume__grid">
+        <div class="resume__col">
+          <h3 class="h-amber reveal">Education</h3>
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <span class="timeline__dot" aria-hidden="true"><svg><use href="#sparkle"/></svg></span>
+              <div class="timeline__date">2020 – 2023</div>
+              <div class="timeline__body">
+                <h4>Pondok Pesantren Modern Bani Tamim</h4>
+                <p>SMA · Ilmu Pengetahuan Alam</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__dot" aria-hidden="true"><svg><use href="#sparkle"/></svg></span>
+              <div class="timeline__date">2024 – 2028</div>
+              <div class="timeline__body">
+                <h4>Institut Teknologi PLN</h4>
+                <p>S1 Teknik Sistem Energi (perkiraan lulus 2028)</p>
+                <p class="gpa">IPK <strong>3,60</strong></p>
+              </div>
+            </li>
+          </ol>
+
+          <h3 class="h-amber reveal">Interests</h3>
+          <ul class="chips reveal">
+            <li class="chip">Pengembangan Organisasi</li>
+            <li class="chip">Kepemimpinan</li>
+            <li class="chip">Teknologi Energi</li>
+          </ul>
+        </div>
+
+        <div class="resume__col">
+          <h3 class="h-amber reveal">Technical Skills</h3>
+          <div class="skills">
+            <div class="skills__group reveal">
+              <h4>Electrical Engineering Skills</h4>
+              <ul class="chips chips--stack">
+                <li class="chip">Teknik Digital</li>
+                <li class="chip">Praktikum Laboratorium</li>
+                <li class="chip">Perawatan Alat Lab</li>
+              </ul>
+            </div>
+            <div class="skills__group reveal">
+              <h4>Soft Skills</h4>
+              <ul class="chips chips--stack">
+                <li class="chip">Kerja Tim</li>
+                <li class="chip">Komunikatif</li>
+                <li class="chip">Disiplin</li>
+              </ul>
+            </div>
+          </div>
+          <svg class="spark spark--big" aria-hidden="true"><use href="#sparkle"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE (sticky) -->
+  <section class="xp" id="experience" data-section>
+    <div class="wrap xp__grid">
+
+      <header class="xp__panel" id="xp-panel">
+        <h2 class="xp__title">Experience</h2>
+        <p class="xp__group" id="xp-group" aria-live="polite">Pengalaman</p>
+        <div class="xp__count" aria-hidden="true"><span id="xp-now">01</span><i>/</i><span id="xp-total">00</span></div>
+        <div class="xp__bar" aria-hidden="true"><span id="xp-bar"></span></div>
+        <p class="xp__hint">Scroll untuk melihat perjalanan saya</p>
+      </header>
+
+      <div class="xp__list">
+
+        <h3 class="xp__label" data-group="Pengalaman">Pengalaman</h3>
+
+        <article class="card xp-item" data-group="Pengalaman">
+          <div class="card__date">May 2025 – Sekarang</div>
+          <h4>Asisten Laboratorium</h4>
+          <p class="card__org">Laboratorium Teknik Digital · Institut Teknologi PLN</p>
+          <ul>
+            <li>Assisted lecturers in preparing and conducting laboratory sessions.</li>
+            <li>Guided students in performing practical experiments and understanding laboratory procedures.</li>
+            <li>Maintained laboratory equipment and ensured proper usage.</li>
+          </ul>
+        </article>
+
+        <article class="card xp-item" data-group="Pengalaman">
+          <div class="card__date">Aug 2026</div>
+          <h4>Pengabdian Masyarakat</h4>
+          <p class="card__org">BEM KBM ITPLN · Bogor</p>
+          <ul>
+            <li>Bertanggung jawab dalam menjaga kesiapan layanan kesehatan selama kegiatan berlangsung serta memastikan peserta mendapatkan penanganan yang baik apabila diperlukan.</li>
+          </ul>
+        </article>
+
+        <article class="card xp-item" data-group="Pengalaman">
+          <div class="card__date">Jun 2026</div>
+          <h4>Event Committee Member</h4>
+          <p class="card__org">PLN Energy Management Indonesia · Institut Teknologi PLN</p>
+          <ul>
+            <li>Served as a committee member in the Public Lecture on Green Attributes: Decarbonization and Sustainable Energy Management for Future Generations.</li>
+            <li>Participated in supporting the implementation of an event focused on decarbonization and sustainable energy management.</li>
+          </ul>
+        </article>
+
+        <article class="card xp-item" data-group="Pengalaman">
+          <div class="card__date">Jun 2026</div>
+          <h4>Divisi Kesehatan</h4>
+          <p class="card__org">LKMM Pra-TD X Energize · Institut Teknologi PLN</p>
+          <ul>
+            <li>Bertanggung jawab dalam menjaga kesiapan layanan kesehatan selama kegiatan berlangsung serta memastikan peserta mendapatkan penanganan yang baik apabila diperlukan.</li>
+          </ul>
+        </article>
+
+        <h3 class="xp__label" data-group="Organisasi">Organisasi</h3>
+
+        <article class="card xp-item" data-group="Organisasi">
+          <div class="card__date">2026 – Sekarang</div>
+          <h4>Kepala Biro Inventaris dan Kesekretarian</h4>
+          <!-- TODO: isi nama organisasi + tanggung jawab utama (di PPTX masih placeholder) -->
+        </article>
+
+        <article class="card xp-item" data-group="Organisasi">
+          <div class="card__date">2025 – 2026</div>
+          <h4>Staff Biro Kemitraan</h4>
+          <!-- TODO: isi nama organisasi + tanggung jawab utama (di PPTX masih placeholder) -->
+        </article>
+
+        <article class="card xp-item" data-group="Organisasi">
+          <div class="card__date">Dec 2022</div>
+          <h4>Ketua Pelaksana</h4>
+          <p class="card__org">Hari Santri Nasional · Pondok Pesantren Modern Bani Tamim</p>
+          <ul>
+            <li>Memimpin tim panitia dalam pelaksanaan Hari Santri Nasional dengan koordinasi lebih dari 60 peserta sehingga acara berjalan lancar dan tepat waktu.</li>
+          </ul>
+        </article>
+
+        <article class="card xp-item" data-group="Organisasi">
+          <div class="card__date">Sep 2022 – Sep 2023</div>
+          <h4>Wakil Ketua OSIS</h4>
+          <p class="card__org">Pondok Pesantren Modern Bani Tamim</p>
+          <ul>
+            <li>Membantu menyusun, menetapkan, dan mengembangkan peraturan serta tata tertib santri.</li>
+            <li>Mengawasi dan memastikan peraturan yang telah ditetapkan berjalan dengan baik.</li>
+            <li>Menegakkan kedisiplinan dan memberikan teguran kepada santri yang melanggar peraturan.</li>
+            <li>Mengawasi pelaksanaan kegiatan dan aktivitas santri di lingkungan pondok pesantren.</li>
+            <li>Mengoordinasikan anggota OSIS dalam menjalankan tugas dan tanggung jawab masing-masing.</li>
+          </ul>
+        </article>
+
+        <article class="card xp-item" data-group="Organisasi">
+          <div class="card__date">Jan 2023</div>
+          <h4>Ketua Pelaksana</h4>
+          <p class="card__org">Bazzar Santri Nasional · Pondok Pesantren Modern Bani Tamim</p>
+          <ul>
+            <li>Bertanggung jawab atas persiapan, pelaksanaan, dan evaluasi acara bazar, termasuk koordinasi vendor, panitia, dan kebutuhan teknis acara.</li>
+          </ul>
+        </article>
+
+        <h3 class="xp__label" data-group="Activities">Activities</h3>
+
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Nov 2026 <span class="tag">Delegasi</span></div>
+          <h4>CREAVERSE 2026 — Special 5th CreSHome Anniversary</h4>
+          <p class="card__org">Delegasi · MNC University, Jakarta · 07 Nov 2026</p>
+        </article>
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Okt – Nov 2026 <span class="tag">Pelatihan</span></div>
+          <h4>Green Jobs Training: Future Skills for a Greener Tomorrow</h4>
+          <p class="card__org">Peserta · Jiva Catalyst x MoNa by WWF-Indonesia</p>
+        </article>
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Jun 2026 <span class="tag">Kepanitiaan</span></div>
+          <h4>Public Lecture on Green Attributes</h4>
+          <p class="card__org">Panitia · PLN Energy Management Indonesia · 23 Jun 2026</p>
+        </article>
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Feb 2026 <span class="tag">Pelatihan</span></div>
+          <h4>Introduction of Green Hydrogen</h4>
+          <p class="card__org">Peserta · IESR x British Embassy Jakarta · Nilai 92,5 · 9–15 Feb 2026</p>
+        </article>
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Jan 2025 <span class="tag">Seminar</span></div>
+          <h4>Seminar PSPPI: Manajemen Talenta dalam Organisasi DUDI-DP</h4>
+          <p class="card__org">Peserta · Institut Teknologi PLN · 04 Jan 2025</p>
+        </article>
+        <article class="card card--slim xp-item" data-group="Activities">
+          <div class="card__date">Nov 2024 <span class="tag">Studium Generale</span></div>
+          <h4>Wisuda 45: Peran Insinyur Menuju Indonesia Emas 2045</h4>
+          <p class="card__org">Peserta · Career Day ITPLN 2024 · 22 Nov 2024</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects" data-section>
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <h2>Projects</h2>
+        <p>Proyek elektronika dan sistem digital yang pernah saya kerjakan.</p>
+      </header>
+
+      <div class="projects__grid">
+        <article class="card card--project reveal">
+          <div class="card__media"><img src="/assets/img/project-smartcane.webp" width="1000" height="628" loading="lazy" alt="Rangkaian smart cane berbasis Arduino dengan sensor ultrasonik di atas breadboard"></div>
+          <div class="card__body">
+            <h3>Smart Cane Berbasis Arduino dan IoT</h3>
+            <dl>
+              <dt>Cara kerja</dt>
+              <dd>Sensor ultrasonik HC-SR04 memancarkan gelombang, lalu program pada mikrokontroler menghitung jarak halangan dari waktu pantulannya. Jika jarak lebih kecil dari batas aman, buzzer berbunyi sebagai peringatan.</dd>
+              <dt>Tujuan</dt>
+              <dd>Memberi peringatan dini ketika ada halangan di depan pengguna.</dd>
+              <dt>Komponen</dt>
+              <dd>Sensor ultrasonik HC-SR04, buzzer, push button, breadboard dan kabel jumper.</dd>
+              <dt>Hasil</dt>
+              <dd>Prototipe pada breadboard.</dd>
+            </dl>
+            <ul class="chips chips--tags"><li class="chip chip--light">Arduino</li><li class="chip chip--light">IoT</li><li class="chip chip--light">HC-SR04</li></ul>
+          </div>
+        </article>
+
+        <article class="card card--project reveal">
+          <div class="card__media"><img src="/assets/img/project-proteus.webp" width="1000" height="628" loading="lazy" alt="Skematik kalkulator penjumlahan 4-bit di Proteus dengan tiga seven-segment"></div>
+          <div class="card__body">
+            <h3>Kalkulator Sederhana Menggunakan Proteus</h3>
+            <dl>
+              <dt>Cara kerja</dt>
+              <dd>Dua bilangan biner 4-bit (A dan B) dimasukkan lewat logic state. IC 7483 (4-bit full adder) menjumlahkan keduanya menjadi S1–S4, lalu IC 7447 (BCD ke seven-segment) mengubah A, B, dan hasil penjumlahan menjadi angka pada tiga seven-segment.</dd>
+              <dt>Tujuan</dt>
+              <dd>Membuat kalkulator penjumlahan sederhana dengan rangkaian logika digital dan mensimulasikannya di Proteus.</dd>
+              <dt>Komponen</dt>
+              <dd>IC 7483 (4-bit adder), 3 IC 7447, 3 seven-segment, logic state (input A dan B), Proteus.</dd>
+              <dt>Hasil</dt>
+              <dd>Simulasi Proteus.</dd>
+            </dl>
+            <ul class="chips chips--tags"><li class="chip chip--light">Proteus</li><li class="chip chip--light">Teknik Digital</li><li class="chip chip--light">IC 7483</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" data-section>
+    <div class="wrap contact__grid">
+      <div class="contact__text reveal">
+        <h2>Let’s<br>Connect</h2>
+        <p>Terima kasih telah meluangkan waktu melihat portofolio saya. Saya terbuka untuk berdiskusi, berkolaborasi, dan berbagi pengalaman di bidang energi dan ketenagalistrikan.</p>
+        <a class="btn btn--amber btn--lg" href="mailto:ferdiansyahagustian7@gmail.com"><span>Kirim email</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <ul class="contact__list">
+        <li class="reveal"><a class="card card--contact" href="mailto:ferdiansyahagustian7@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span>ferdiansyahagustian7@gmail.com</span></a></li>
+        <li class="reveal"><a class="card card--contact" href="https://wa.me/6281287412159" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>081287412159</span></a></li>
+        <li class="reveal"><a class="card card--contact" href="https://www.linkedin.com/search/results/all/?keywords=Ferdiansyah%20Agustian" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><span>linkedin.com/ferdiansyah agustian</span></a></li>
+        <li class="reveal"><a class="card card--contact" href="https://instagram.com/efrdy_" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg><span>@efrdy_</span></a></li>
+      </ul>
+    </div>
+    <footer class="footer">
+      <div class="wrap">© <span id="year">2026</span> Ferdiansyah Dwi Agustian · Portfolio</div>
+    </footer>
+  </section>
+
+</main>
+
+<!-- Libs (versi dipatok) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.net.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/rough-notation@0.5.1/lib/rough-notation.iife.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
